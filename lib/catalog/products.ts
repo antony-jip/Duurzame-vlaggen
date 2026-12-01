@@ -11,6 +11,20 @@
  * "quote-only" (no live configure/price/checkout). See docs/GO-LIVE.md.
  */
 
+import {
+  AFBRAAK_TESTS,
+  HOOFDTEST,
+  pctNl,
+} from "@/lib/claims/afbreekbaarheid";
+
+/**
+ * Afbraakzin voor de korte antwoorden. Alles komt uit de claimbron: omgeving,
+ * percentage en termijn staan er altijd bij. De pagina linkt zelf naar
+ * /afbreekbaarheid in het materiaalblok.
+ */
+const BODEM = AFBRAAK_TESTS.find((t) => t.code === "D5988")!;
+const AFBRAAK_ZIN = `In ${HOOFDTEST.omgeving.toLowerCase()} brak ${pctNl(HOOFDTEST.afbraakPct)}% af in ${HOOFDTEST.duur} (${HOOFDTEST.norm}), in ${BODEM.omgeving.toLowerCase()} ${pctNl(BODEM.afbraakPct)}% in ${BODEM.duur} (${BODEM.norm}). Onbehandeld polyester brak in zeewater ${pctNl(HOOFDTEST.referentiePct!)}% af in dezelfde test.`;
+
 export type ProductCategory = "vlag" | "hardware";
 
 export interface CatalogSize {
@@ -206,7 +220,7 @@ export const PRODUCTS: CatalogProduct[] = [
     ),
     kortAntwoord: [
       "Een baniervlag is de verticale vlag aan een baniermast: smal, staand en van veraf leesbaar. Je ziet ze bij entrees, langs de weg en op beurzen. Wij leveren elf standaardmaten, altijd breedte × hoogte, van 100 × 250 cm tot 150 × 600 cm. Het meest gekozen is 100 × 300 cm, passend bij een mast van 6 meter.",
-      "Baniervlaggen hangen vaak maandenlang buiten en vangen dus continu wind, regen en UV. Het doek is 100% polyester powered by CiCLO®. Onafhankelijke ASTM-tests laten 91% biologische afbraak in grond zien en 94% in zeewater, terwijl vergelijkbaar onbehandeld polyester op 0% en 5% blijft steken. Aan de mast merk je daar niets van: dezelfde kwaliteit en UV-bestendigheid als gewoon vlaggendoek.",
+      `Baniervlaggen hangen vaak maandenlang buiten en vangen dus continu wind, regen en UV. Het doek is 100% polyester powered by CiCLO®. ${AFBRAAK_ZIN} Aan de mast merk je daar niets van: dezelfde kwaliteit en UV-bestendigheid als gewoon vlaggendoek.`,
     ],
     accent: "forest",
     // ORDERABLE (2026-07-13). Probo code `flag-ciclo`; option tree verified live.
@@ -291,7 +305,7 @@ export const PRODUCTS: CatalogProduct[] = [
     ),
     kortAntwoord: [
       "Een mastvlag is de klassieke vlag aan een staande vlaggenmast. Maten geven we als breedte × hoogte, en de masthoogte bepaalt welke past: 150 × 100 cm bij een mast van 2 tot 3 meter, 180 × 120 cm bij een vlaggenstok van 4 tot 5 meter, 225 × 150 cm bij 6 tot 7 meter, 300 × 200 cm bij 8 tot 9 meter en 350 × 225 cm bij 10 meter.",
-      "Mastvlaggen worden geleverd met een stevige band en koord. Het doek is 100% polyester powered by CiCLO®. Onafhankelijke ASTM-tests laten 91% biologische afbraak in grond zien en 94% in zeewater, terwijl vergelijkbaar onbehandeld polyester op 0% en 5% blijft steken.",
+      `Mastvlaggen worden geleverd met een stevige band en koord. Het doek is 100% polyester powered by CiCLO®. ${AFBRAAK_ZIN}`,
     ],
     accent: "sage-blue",
     // ORDERABLE (2026-07-13). Same Flag-CiCLO® fabric as the baniervlag. Mast flags
@@ -306,7 +320,7 @@ export const PRODUCTS: CatalogProduct[] = [
     category: "vlag",
     tagline: "Overal opgezet. Laat overal minder achter.",
     description:
-      "Licht, draagbaar, overal inzetbaar. Op evenementen, in de winkel, langs het sportveld. Kies straightflag of squareflag, geleverd met stok en draagtas. Het doek is Flag-CiCLO®: vezels die loslaten breken af in plaats van als microplastic te blijven liggen. In zeewater 94,2% in ruim drie en een half jaar.",
+      "Licht, draagbaar, overal inzetbaar. Op evenementen, in de winkel, langs het sportveld. Kies straightflag of squareflag, met stok en draagtas naar keuze. Het doek is Flag-CiCLO®: vezels die loslaten breken af in plaats van als microplastic te blijven liggen. In zeewater 94,2% in ruim drie en een half jaar.",
     // priceFrom = goedkoopste maat (Straight S, 80×220 = €40) met samenstelling
     // "Alleen vlag" (€0). De configurator opent op "Vlag + stok" (+€15), dus de
     // openingsprijs ligt hoger dan deze vanafprijs.
@@ -407,8 +421,8 @@ export const PRODUCTS: CatalogProduct[] = [
       },
     ],
     kortAntwoord: [
-      "Een beachvlag, ook wel beachflag genoemd, is een lichte vlag aan een flexibele stok die je zonder mast neerzet. Beachvlaggen en beachflags zijn hetzelfde product: de eerste spelling is Nederlands, de tweede komt uit de branche. Ideaal voor evenementen, beurzen, sportvelden en acties bij de winkel. Je kiest tussen het gebogen straightflag-silhouet (80 × 220 tot 90 × 430 cm) en de rechthoekige squareflag (75 × 200 tot 75 × 400 cm), inclusief stok en draagtas.",
-      "Beachvlaggen zet je vaak tijdelijk in, en juist dan telt wat er daarna mee gebeurt. Het doek is 100% polyester powered by CiCLO®. Onafhankelijke ASTM-tests laten 91% biologische afbraak in grond zien en 94% in zeewater, terwijl vergelijkbaar onbehandeld polyester op 0% en 5% blijft steken.",
+      "Een beachvlag, ook wel beachflag genoemd, is een lichte vlag aan een flexibele stok die je zonder mast neerzet. Beachvlaggen en beachflags zijn hetzelfde product: de eerste spelling is Nederlands, de tweede komt uit de branche. Ideaal voor evenementen, beurzen, sportvelden en acties bij de winkel. Je kiest tussen het gebogen straightflag-silhouet (80 × 220 tot 90 × 430 cm) en de rechthoekige squareflag (75 × 200 tot 75 × 400 cm), met stok en draagtas naar keuze.",
+      `Beachvlaggen zet je vaak tijdelijk in, en juist dan telt wat er daarna mee gebeurt. Het doek is 100% polyester powered by CiCLO®. ${AFBRAAK_ZIN}`,
     ],
     accent: "terracotta",
     // ORDERABLE (2026-07-13, owner-confirmed). Default code `beachflag-straight`;
@@ -467,7 +481,7 @@ export const PRODUCTS: CatalogProduct[] = [
     gallery: [],
     kortAntwoord: [
       "Een gevelvlag hangt aan een schuine uithouder aan de muur van je pand, zodat je merk op ooghoogte van de straat zichtbaar is. Er zijn drie maten, breedte × hoogte: 100 × 70 cm, 150 × 100 cm en 225 × 150 cm. Waar een mastvlag om ruimte vraagt, werkt een gevelvlag juist in een straat of winkelgebied.",
-      "Gevelvlaggen hangen doorgaans permanent, dus het doek staat jaar in jaar uit in het weer. Het doek is 100% polyester powered by CiCLO®. Onafhankelijke ASTM-tests laten 91% biologische afbraak in grond zien en 94% in zeewater, terwijl vergelijkbaar onbehandeld polyester op 0% en 5% blijft steken.",
+      `Gevelvlaggen hangen doorgaans permanent, dus het doek staat jaar in jaar uit in het weer. Het doek is 100% polyester powered by CiCLO®. ${AFBRAAK_ZIN}`,
     ],
     accent: "sage-purple",
     // ORDERABLE (2026-07-13, owner-confirmed). Chain: amount → flag-ciclo → size
