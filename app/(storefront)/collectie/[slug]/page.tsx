@@ -27,6 +27,7 @@ import {
   pctNl,
 } from "@/lib/claims/afbreekbaarheid";
 import { BEDRIJF } from "@/lib/bedrijf";
+import { getKoopgids } from "@/lib/catalog/koopgids";
 import { ProcesStappen } from "@/components/ui";
 import { ProductConfigurator } from "./ProductConfigurator";
 import { ProductGallery } from "./ProductGallery";
@@ -78,7 +79,7 @@ const SEO_DESCRIPTIONS: Record<string, string> = {
   mastvlag:
     "Mastvlag bedrukken in vijf maten, van 150 × 100 tot 350 × 225 cm. Mastvlaggen met band en koord, op biologisch afbreekbaar doek. Geleverd in 5 werkdagen.",
   beachvlag:
-    "Beachvlag bedrukken met je logo, straight of square, inclusief stok en draagtas. Beachflags op biologisch afbreekbaar doek, geleverd in 5 werkdagen.",
+    "Beachvlag bedrukken met je logo, straight of square, met stok en draagtas naar keuze. Beachflags op biologisch afbreekbaar doek, geleverd in 5 werkdagen.",
   gevelvlag:
     "Gevelvlag bedrukken in drie maten: 100 × 70, 150 × 100 en 225 × 150 cm. Gevelvlaggen met band, koord en lus, op biologisch afbreekbaar doek.",
   vlaggenmast:
@@ -179,6 +180,19 @@ export default async function ProductPage({
     ],
   });
 
+  const gids = getKoopgids(product);
+  const faqJsonLd = gids
+    ? jsonLd({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: gids.vragen.map((v) => ({
+          "@type": "Question",
+          name: v.vraag,
+          acceptedAnswer: { "@type": "Answer", text: v.antwoord },
+        })),
+      })
+    : null;
+
   // Galerij = de eigen productbeelden. (Het generieke band-en-ringen-detail is
   // eruit: dat stond op elke vlagpagina en voegde niets toe.)
   const gallery = product.gallery;
@@ -194,6 +208,12 @@ export default async function ProductPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: breadcrumbJsonLd }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: faqJsonLd }}
+        />
+      )}
       <nav className={styles.breadcrumb} aria-label="Kruimelpad">
         <Link href="/collectie">{dict.nav.collection}</Link>
         <span aria-hidden="true">/</span>
@@ -355,6 +375,24 @@ export default async function ProductPage({
           </h2>
           {product.kortAntwoord.map((alinea) => (
             <p key={alinea.slice(0, 40)}>{alinea}</p>
+          ))}
+        </section>
+      )}
+      {gids && (
+        <section className={styles.gids} aria-labelledby="koopgids">
+          <h2 id="koopgids" className={styles.kortAntwoordTitel}>
+            {gids.titel}
+          </h2>
+          {gids.vragen.map((v) => (
+            <div key={v.vraag} className={styles.gidsItem}>
+              <h3 className={styles.gidsVraag}>{v.vraag}</h3>
+              <p>{v.antwoord}</p>
+              {v.link && (
+                <p>
+                  <Link href={v.link.href}>{v.link.tekst}</Link>
+                </p>
+              )}
+            </div>
           ))}
         </section>
       )}
