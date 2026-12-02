@@ -84,17 +84,19 @@ function naGebruik(): GidsVraag {
   };
 }
 
+/** "mast 8/9 m" uit de catalogus als zin: "een mast van 8 tot 9 meter". */
+function mastAdviesZin(advies: string): string {
+  return advies
+    .replace(/^mast /, "een mast van ")
+    .replace(/^vlaggenstok /, "een vlaggenstok van ")
+    .replace("/", " tot ")
+    .replace(/ m$/, " meter");
+}
+
 function mastvlagGids(product: CatalogProduct): Koopgids {
   const maten = product.sizes
     .filter((s) => s.mastAdvies)
-    .map((s) => {
-      const advies = s.mastAdvies!
-        .replace(/^mast /, "een mast van ")
-        .replace(/^vlaggenstok /, "een vlaggenstok van ")
-        .replace("/", " tot ")
-        .replace(/ m$/, " meter");
-      return `${s.label} bij ${advies}`;
-    });
+    .map((s) => `${s.label} bij ${mastAdviesZin(s.mastAdvies!)}`);
   const populair = product.sizes.find((s) => s.popular);
   return {
     titel: "Mastvlag kiezen: de vragen die je vooraf hebt",
@@ -176,9 +178,94 @@ function beachvlagGids(product: CatalogProduct): Koopgids {
   };
 }
 
+function baniervlagGids(product: CatalogProduct): Koopgids {
+  const populair = product.sizes.find((s) => s.popular);
+  const breedtes = [...new Set(product.sizes.map((s) => s.widthCm))].sort(
+    (a, b) => a! - b!,
+  );
+  const perBreedte = breedtes.map((b) => {
+    const rij = product.sizes
+      .filter((s) => s.widthCm === b && s.mastAdvies)
+      .map((s) => `${s.label} bij ${mastAdviesZin(s.mastAdvies!)}`);
+    return `Breedte ${b} cm: ${rij.join("; ")}`;
+  });
+  return {
+    titel: "Baniervlag kiezen: de vragen die je vooraf hebt",
+    vragen: [
+      {
+        vraag: "Welke maat baniervlag past bij mijn baniermast?",
+        antwoord: `Kies de maat die past bij je mast. Maten geven we altijd als breedte × hoogte. ${perBreedte.join(". ")}.${populair ? ` De meest gekozen maat is ${populair.label}.` : ""}`,
+      },
+      {
+        vraag: "Wat is het verschil tussen een baniervlag en een mastvlag?",
+        antwoord:
+          "Een baniervlag staat verticaal: smal en hoog, van veraf leesbaar bij een entree, op een beurs of langs de weg. Een mastvlag hijs je aan een vlaggenmast of vlaggenstok.",
+        link: { href: "/collectie/mastvlag", tekst: "Bekijk de mastvlag" },
+      },
+      {
+        vraag: "Wat is de tunnel bij een baniervlag?",
+        antwoord:
+          "Met tunnel schuift het doek als een koker om de mast. Dat is de standaard voor baniermasten. Daarnaast kies je aan welke kant van het doek de mast zit en of de band en het garen wit of zwart zijn. Het doek zelf krijgt jouw ontwerp.",
+      },
+      prijsVraag(product, "Baniervlaggen"),
+      LEVENSDUUR,
+      naGebruik(),
+      ONTWERP,
+      LEVERTIJD,
+      {
+        vraag: "Ik wil baniervlaggen voor mijn bedrijf, gemeente of evenement.",
+        antwoord:
+          "Dat kan. Bij meer stuks loopt de staffelkorting mee in de prijs. Twijfel je over aantallen en maten, vraag dan een offerte aan via de configurator. Voor een aanbesteding of inkoopdossier staat er een aparte pagina klaar.",
+        link: { href: "/voor-gemeenten", tekst: "Baniervlaggen voor gemeenten" },
+      },
+    ],
+  };
+}
+
+function gevelvlagGids(product: CatalogProduct): Koopgids {
+  const maten = product.sizes.map((s) => s.label).join(", ");
+  return {
+    titel: "Gevelvlag kiezen: de vragen die je vooraf hebt",
+    vragen: [
+      {
+        vraag: "Welke maat gevelvlag kies ik?",
+        antwoord: `Maten geven we altijd als breedte × hoogte: ${maten}.`,
+      },
+      {
+        vraag: "Hoe hang ik een gevelvlag op?",
+        antwoord:
+          "Een gevelvlag hangt aan een gevelstok, de schuine uithouder aan de muur van je pand. De vlag heeft band, koord en lus, daarmee knoop je hem vast aan de gevelstok. Gevelstokken en houders kies je erbij in de configurator.",
+      },
+      {
+        vraag: "Wat is het verschil tussen een gevelvlag en een mastvlag?",
+        antwoord:
+          "Een mastvlag hijs je aan een mast of vlaggenstok. Een gevelvlag hangt aan een schuine uithouder aan de muur van je pand, zodat hij op ooghoogte van de straat zichtbaar is. Dat werkt in een straat of winkelgebied waar geen ruimte is voor een mast.",
+        link: { href: "/collectie/mastvlag", tekst: "Bekijk de mastvlag" },
+      },
+      {
+        vraag: "Welke kant komt de gevelstok, en welke kleur band kies ik?",
+        antwoord:
+          "Bij mastzijde kies je aan welke kant van het doek de gevelstok komt, passend bij de plek aan je gevel. Band, koord en lus zijn wit of zwart; dat is niet de kleur van het doek.",
+      },
+      prijsVraag(product, "Gevelvlaggen"),
+      naGebruik(),
+      ONTWERP,
+      LEVERTIJD,
+      {
+        vraag: "Ik wil gevelvlaggen voor een gemeente of meerdere panden.",
+        antwoord:
+          "Dat kan, ook met een offerte als pdf. Bij elke bestelling krijg je het inkoopdossier met de testresultaten en de herkomst van het doek, klaar voor een aanbesteding.",
+        link: { href: "/voor-gemeenten", tekst: "Gevelvlaggen voor gemeenten" },
+      },
+    ],
+  };
+}
+
 /** De koopgids van een product, of null als er (nog) geen is. */
 export function getKoopgids(product: CatalogProduct): Koopgids | null {
   if (product.slug === "mastvlag") return mastvlagGids(product);
   if (product.slug === "beachvlag") return beachvlagGids(product);
+  if (product.slug === "baniervlag") return baniervlagGids(product);
+  if (product.slug === "gevelvlag") return gevelvlagGids(product);
   return null;
 }
