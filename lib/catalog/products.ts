@@ -158,7 +158,7 @@ export const PRODUCTS: CatalogProduct[] = [
     slug: "baniervlag",
     name: "Baniervlag",
     category: "vlag",
-    tagline: "Valt op. En laat na afdanking veel minder achter.",
+    tagline: "Valt op. Met doek waarvan de afbraak is gemeten.",
     description:
       "Onze bestseller. De verticale banier die je merk laat knallen bij de ingang, op beurzen en langs de weg. Gedrukt op Flag-CiCLO® doek: in zeewater brak 94,2% daarvan af in ruim drie en een half jaar, tegen 3,8% voor gewoon polyester in dezelfde test.",
     // priceFrom = goedkoopste maat (100×250 = €32,50) uit de configurator.
@@ -234,7 +234,7 @@ export const PRODUCTS: CatalogProduct[] = [
     slug: "mastvlag",
     name: "Mastvlag",
     category: "vlag",
-    tagline: "De klassieker aan je mast. Met een kortere nalatenschap.",
+    tagline: "De klassieker aan je mast, op doek waarvan de afbraak is gemeten.",
     description:
       "Hijs 'm aan je mast, staand of liggend. Gedrukt op biologisch afbreekbaar doek, afgewerkt met een stevige band en koord die jaren meegaan. Wat er na afdanking van het doek achterblijft, breekt af: in bodem 91,1% in ruim drie jaar, volgens ASTM D5988.",
     // priceFrom = kleinste maat uit het lokale retailmodel (150×100).
@@ -318,7 +318,7 @@ export const PRODUCTS: CatalogProduct[] = [
     slug: "beachvlag",
     name: "Beachvlag",
     category: "vlag",
-    tagline: "Overal opgezet. Laat overal minder achter.",
+    tagline: "Overal opgezet, van strand tot evenement.",
     description:
       "Licht, draagbaar, overal inzetbaar. Op evenementen, in de winkel, langs het sportveld. Kies straightflag of squareflag, met stok en draagtas naar keuze. Het doek is Flag-CiCLO®: vezels die loslaten breken af in plaats van als microplastic te blijven liggen. In zeewater 94,2% in ruim drie en een half jaar.",
     // priceFrom = goedkoopste maat (Straight S, 80×220 = €40) met samenstelling

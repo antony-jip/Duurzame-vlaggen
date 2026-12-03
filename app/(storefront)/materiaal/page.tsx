@@ -210,7 +210,7 @@ export default function MateriaalPage() {
             </div>
             <div className={`${styles.compareCard} ${styles.compareGood}`}>
               <span className={styles.compareTag}>Flag-CiCLO®</span>
-              <h3>Laat minder microplastic achter</h3>
+              <h3>Losgelaten vezels breken af</h3>
               <ul className={styles.compareList}>
                 <li>
                   In zeewater brak {pctNl(HOOFDTEST.afbraakPct)}% van het doek

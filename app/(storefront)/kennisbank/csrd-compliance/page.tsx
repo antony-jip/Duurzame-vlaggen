@@ -64,7 +64,7 @@ const WHO = [
 const SOLUTIONS = [
   {
     icon: <Recycle size={24} />,
-    title: "Laat minder microplastic achter",
+    title: "Losgelaten vezels breken af",
     body: `Vezels die tijdens gebruik loslaten breken af in plaats van te blijven liggen. In ${HOOFD_OMGEVING} brak ${HOOFD_PCT}% van het doek af in ${HOOFDTEST.duur} (${HOOFDTEST.code}).`,
   },
   {

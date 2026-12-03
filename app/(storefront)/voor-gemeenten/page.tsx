@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   // vraag). 31 tekens, met "duurzame" er nog steeds in.
   title: "Duurzame vlaggen voor gemeenten",
   description:
-    "Vlaggen voor gemeenten die minder microplastic achterlaten in de openbare ruimte. In zeewater brak 94,2% van het doek af in ruim drie en een half jaar (ASTM D6691). Klaar voor MVI en aanbestedingen.",
+    "Vlaggen voor gemeenten, op doek waarvan losgelaten vezels afbreken. In zeewater brak 94,2% van het doek af in ruim drie en een half jaar (ASTM D6691). Klaar voor MVI en aanbestedingen.",
 };
 
 const WAVE_PATH =
@@ -47,7 +47,7 @@ const WAVE_PATH =
 const REASONS = [
   {
     icon: <Leaf size={24} />,
-    title: "Laat minder microplastic achter",
+    title: "Losgelaten vezels breken af",
     body: `Vezels die tijdens gebruik loslaten breken af in plaats van te blijven liggen. In ${HOOFDTEST.omgeving.toLowerCase()} brak ${HOOFD_PCT}% van het doek af in ${HOOFDTEST.duur} (${HOOFDTEST.norm}).`,
   },
   {
@@ -72,7 +72,7 @@ const PRODUCTS = [
     icon: <FlagGevel size={24} />,
     kicker: "Gemeentehuizen",
     title: "Gevelvlag",
-    body: "Het gemeentewapen of logo in full-color aan het gemeentehuis of openbare gebouwen, op biologisch afbreekbaar doek dat minder microplastic achterlaat.",
+    body: "Het gemeentewapen of logo in full-color aan het gemeentehuis of openbare gebouwen, op biologisch afbreekbaar doek.",
     href: "/collectie/gevelvlag",
     label: "Bekijk gevelvlaggen",
   },
@@ -116,10 +116,8 @@ export default function VoorGemeentenPage() {
               <span className={styles.heroAccent}>zichtbaar</span> maken.
             </h1>
             <p className={styles.heroSub}>
-              Vlaggen voor gemeenten: duurzaam en biologisch afbreekbaar, en ze
-              laten minder microplastic achter in de openbare ruimte. Vezels
-              die tijdens gebruik loslaten breken af in plaats van te blijven
-              liggen. In {HOOFDTEST.omgeving.toLowerCase()} brak {HOOFD_PCT}%
+              Vlaggen voor gemeenten: duurzaam en biologisch afbreekbaar. Vezels die tijdens gebruik loslaten breken
+              af in plaats van te blijven liggen. In {HOOFDTEST.omgeving.toLowerCase()} brak {HOOFD_PCT}%
               van het doek af in {HOOFDTEST.duur} ({HOOFDTEST.norm}). Meetbaar
               voor MVI-rapportages en geschikt voor aanbestedingen.
             </p>
@@ -208,8 +206,8 @@ export default function VoorGemeentenPage() {
             <Badge variant="personal">Toepassingen</Badge>
             <h2 id="products-title">Van gemeentehuis tot straatversiering.</h2>
             <p className="lead">
-              Dezelfde kwaliteit als traditionele vlaggen, maar het doek laat
-              minder microplastic achter in de openbare ruimte. Welke vlaggen
+              Dezelfde kwaliteit als traditionele vlaggen, maar met doek waarvan
+              losgelaten vezels afbreken. Welke vlaggen
               heeft jouw gemeente nodig?
             </p>
           </div>

@@ -203,7 +203,7 @@ export default function CertificeringenPage() {
       <section className={styles.section} aria-labelledby="how-title">
         <Container>
           <div className={styles.sectionHead}>
-            <Badge variant="primary">Laat minder microplastic achter</Badge>
+            <Badge variant="primary">Losgelaten vezels breken af</Badge>
             <h2 id="how-title">Hoe het werkt, in drie zinnen.</h2>
             <p className="lead">
               CiCLO® technologie zit verwerkt in de vezels zelf.

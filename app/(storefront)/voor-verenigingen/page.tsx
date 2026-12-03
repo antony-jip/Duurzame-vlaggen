@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   // vereniging". Beide woorden staan er nu in; 40 tekens, dus binnen budget.
   title: "Clubvlaggen voor verenigingen. Duurzaam.",
   description:
-    "Duurzame vlaggen voor je vereniging: biologisch afbreekbare clubvlaggen in jullie exacte clubkleuren, met staffelkorting vanaf 10 stuks en doek dat minder microplastic achterlaat op het sportpark.",
+    "Duurzame vlaggen voor je vereniging: biologisch afbreekbare clubvlaggen in jullie exacte clubkleuren, met staffelkorting vanaf 10 stuks en doek waarvan losgelaten vezels afbreken.",
 };
 
 const WAVE_PATH =
@@ -140,9 +140,7 @@ export default function VoorVerenigingenPage() {
             </h1>
             <p className={styles.heroSub}>
               Duurzame, biologisch afbreekbare vlaggen voor jullie vereniging.
-              Zelfde kwaliteit en clubkleuren als traditioneel polyester, maar
-              het doek laat minder microplastic achter op het sportpark. Vezels
-              die tijdens gebruik loslaten breken af in plaats van te blijven
+              Zelfde kwaliteit en clubkleuren als traditioneel polyester. Vezels die tijdens gebruik loslaten breken af in plaats van te blijven
               liggen. In {HOOFDTEST.omgeving.toLowerCase()} brak {HOOFD_PCT}%
               van het doek af in {HOOFDTEST.duur} ({HOOFDTEST.norm}).
             </p>
@@ -231,8 +229,7 @@ export default function VoorVerenigingenPage() {
                 term waarop verenigingen zoeken. */}
             <h2 id="products-title">Vlaggen voor elke vereniging.</h2>
             <p className="lead">
-              Van clubhuis tot wedstrijdveld: vlaggen die opvallen en die na het
-              seizoen minder microplastic achterlaten.
+              Van clubhuis tot wedstrijdveld: vlaggen die opvallen en waarvan losgelaten vezels afbreken.
             </p>
           </div>
           <div className={styles.cardGrid}>

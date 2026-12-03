@@ -87,7 +87,7 @@ export function VergelijkVlaggen({
             </div>
             <div className={styles.body}>
               <h3 className={`${styles.cardTitle} ${styles.cardTitleCiclo}`}>
-                Laat minder microplastic achter
+                Losgelaten vezels breken af
               </h3>
               <p className={styles.cardText}>
                 Vezels die tijdens gebruik loslaten breken af in plaats van te

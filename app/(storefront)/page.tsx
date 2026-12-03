@@ -12,7 +12,6 @@ import {
   ShieldCheck,
   Truck,
   Droplet,
-  NoEntry,
   Check,
   Close,
   Price,
@@ -47,7 +46,7 @@ const USPS = [
   { icon: <Leaf size={20} />, title: "Biologisch afbreekbaar doek" },
   { icon: <Recycle size={20} />, title: "94,2% afgebroken in zeewater" },
   { icon: <Droplet size={20} />, title: "Inkt op waterbasis" },
-  { icon: <NoEntry size={20} />, title: "Laat minder microplastic achter" },
+  { icon: <Check size={20} />, title: "Losgelaten vezels breken af" },
   { icon: <ShieldCheck size={20} />, title: "Inkoopdossier bij elke order" },
   { icon: <Truck size={20} />, title: "Binnen 5 werkdagen geleverd" },
 ];

@@ -148,6 +148,12 @@ const VERBODEN: VerbodenClaim[] = [
     waarom:
       "CiCLO vermindert de afgifte niet. Een percentage 'minder microplastics' bestaat niet.",
   },
+  {
+    naam: "laat minder microplastic achter",
+    patroon: /\blaat(en)?\s+minder\s+microplastic|minder\s+microplastic\w*\s+achter|\blaat(en)?\s+(\w+\s+)?minder\s+achter/i,
+    waarom:
+      "CiCLO vermindert de afgifte niet, het versnelt de afbraak van losgelaten vezels. Schrijf: vezels die loslaten breken af, met meting en termijn.",
+  },
 ];
 
 describe("claim-linter", () => {

@@ -491,7 +491,7 @@ export default function MicroplasticsPage() {
           <div className={styles.ctaBand}>
             <div className={styles.ctaInner}>
               <h2 id="cta-title" className={styles.ctaTitle}>
-                Kies een vlag die minder microplastic achterlaat.
+                Kies een vlag waarvan losgelaten vezels afbreken.
               </h2>
               <p className={styles.ctaSub}>
                 Vezels die tijdens gebruik loslaten breken af in plaats van te

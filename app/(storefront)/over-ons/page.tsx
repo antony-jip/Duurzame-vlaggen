@@ -47,7 +47,7 @@ const OPBRENGST = [
   },
   {
     icon: <Leaf size={26} />,
-    title: "Je laat minder microplastic achter",
+    title: "Losgelaten vezels breken af",
     body: `Vezels die tijdens gebruik loslaten breken af in plaats van te blijven liggen. In zeewater brak ${pctNl(HOOFDTEST.afbraakPct)}% van het doek af in ${HOOFDTEST.duur} (${HOOFDTEST.code}).`,
   },
   {

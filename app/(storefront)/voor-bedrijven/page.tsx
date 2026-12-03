@@ -46,7 +46,7 @@ const WAVE_PATH =
 const REASONS = [
   {
     icon: <ShieldCheck size={24} />,
-    title: "Laat minder microplastic achter",
+    title: "Losgelaten vezels breken af",
     body: `Vezels die tijdens gebruik loslaten breken af in plaats van te blijven liggen. In ${HOOFDTEST.omgeving.toLowerCase()} brak ${HOOFD_PCT}% van het doek af in ${HOOFDTEST.duur} (${HOOFDTEST.norm}).`,
   },
   {
@@ -80,7 +80,7 @@ const PRODUCTS = [
     icon: <FlagMast size={24} />,
     kicker: "Klassiek display",
     title: "Mastvlag",
-    body: "De vertrouwde mastvlag, met dezelfde levensduur en kwaliteit als gewoon polyester. Laat minder microplastic achter, want vezels die loslaten breken af in plaats van te blijven liggen.",
+    body: "De vertrouwde mastvlag, met dezelfde levensduur en kwaliteit als gewoon polyester. Vezels die loslaten breken af in plaats van te blijven liggen.",
     href: "/collectie/mastvlag",
     label: "Bekijk mastvlaggen",
   },
