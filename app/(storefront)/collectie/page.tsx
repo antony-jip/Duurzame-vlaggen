@@ -52,6 +52,43 @@ const TRUST = [
   },
 ];
 
+const KEUZEHULP = [
+  {
+    situatie: "Je hebt al een vlaggenmast",
+    advies: "Mastvlag",
+    href: "/collectie/mastvlag",
+    tekst:
+      "De liggende vlag aan een mast of stok. Per maat staat erbij welke mast past, van 150 x 100 cm voor een mast van 2 of 3 meter tot 350 x 225 cm voor een mast van 10 meter.",
+  },
+  {
+    situatie: "Je wilt een hoge, smalle vlag voor je pand of terrein",
+    advies: "Baniervlag",
+    href: "/collectie/baniervlag",
+    tekst:
+      "De staande vlag, met tunnel of zonder, van 100 x 250 cm voor een mast van 5 meter tot 150 x 600 cm voor een mast van 11 meter.",
+  },
+  {
+    situatie: "Je hebt een evenement, winkelstraat of strand",
+    advies: "Beachvlag",
+    href: "/collectie/beachvlag",
+    tekst:
+      "In straight- of square-model, op te zetten op strand, plein of evenement, van 75 x 200 cm tot 90 x 430 cm. Stok en draagtas kies je zelf bij het samenstellen.",
+  },
+  {
+    situatie: "Je wilt je merk aan de gevel",
+    advies: "Gevelvlag",
+    href: "/collectie/gevelvlag",
+    tekst: "De vlag aan je gevel, in 100 x 70, 150 x 100 of 225 x 150 cm.",
+  },
+  {
+    situatie: "Je hebt nog geen mast",
+    advies: "Vlaggenmast",
+    href: "/collectie/vlaggenmast",
+    tekst:
+      "De aluminium Easylift in 6, 7 of 8 meter en vier kleuren, zodat vlag en mast samen in een bestelling zitten.",
+  },
+];
+
 export default async function CollectiePage() {
   const { dict } = await getMessages();
   const products = getAllProducts();
@@ -131,6 +168,35 @@ export default async function CollectiePage() {
           );
         })}
       </div>
+
+      <section className={styles.keuze} aria-labelledby="keuzehulp-title">
+        <h2 id="keuzehulp-title">Welke duurzame vlag past bij jou?</h2>
+        <p className={styles.keuzeIntro}>
+          Onze vlaggen worden op maat bedrukt op hetzelfde biologisch
+          afbreekbare doek. Het verschil zit in waar de vlag hangt. Kies op
+          basis van je situatie.
+        </p>
+        <ul className={styles.keuzeLijst}>
+          {KEUZEHULP.map((k) => (
+            <li key={k.href} className={styles.keuzeItem}>
+              <span className={styles.keuzeSituatie}>{k.situatie}</span>
+              <Link href={k.href} className={styles.keuzeAdvies}>
+                {k.advies}
+              </Link>
+              <p>{k.tekst}</p>
+            </li>
+          ))}
+        </ul>
+        <p className={styles.keuzeVervolg}>
+          Twijfel je over de maat? Lees de{" "}
+          <Link href="/kennisbank/vlaggen-kiezen">
+            gids om een vlag te kiezen
+          </Link>
+          . Een vlag voor een gemeente, bedrijf of vereniging met een eigen
+          ontwerp? <Link href="/contact">Vraag een offerte aan</Link> en stuur
+          je logo mee.
+        </p>
+      </section>
 
       <div className={styles.trust}>
         {TRUST.map((item) => (

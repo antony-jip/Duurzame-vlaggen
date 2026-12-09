@@ -251,3 +251,59 @@
   margin-top: var(--space-lg);
   text-align: center;
 }
+
+/* ---- Keuzehulp per situatie ---- */
+.keuze {
+  margin-top: clamp(48px, 6vw, 88px);
+}
+.keuze h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  margin-bottom: var(--space-sm);
+}
+.keuzeIntro {
+  max-width: 62ch;
+  margin-bottom: var(--space-lg);
+}
+.keuzeLijst {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+.keuzeItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: var(--space-md);
+  background: var(--color-white);
+  border: 1px solid var(--forest-6);
+  border-radius: var(--radius-lg);
+}
+.keuzeItem p {
+  margin: 0;
+}
+.keuzeSituatie {
+  font-size: 0.875rem;
+  color: var(--color-stone);
+}
+.keuzeAdvies {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--color-forest);
+}
+.keuzeAdvies:hover {
+  color: var(--color-terracotta);
+}
+.keuzeVervolg {
+  margin-top: var(--space-lg);
+  max-width: 70ch;
+}
+@media (max-width: 720px) {
+  .keuzeLijst {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
