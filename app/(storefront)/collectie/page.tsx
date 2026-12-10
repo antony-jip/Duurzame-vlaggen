@@ -193,8 +193,12 @@ export default async function CollectiePage() {
             gids om een vlag te kiezen
           </Link>
           . Een vlag voor een gemeente, bedrijf of vereniging met een eigen
-          ontwerp? <Link href="/contact">Vraag een offerte aan</Link> en stuur
-          je logo mee.
+          ontwerp? Lees hoe je een{" "}
+          <Link href="/kennisbank/vlag-laten-maken-met-logo">
+            vlag met logo laat maken
+          </Link>{" "}
+          of <Link href="/contact">vraag een offerte aan</Link> en stuur je
+          logo mee.
         </p>
       </section>
 

@@ -52,6 +52,7 @@ export const KENNISBANK_SLUGS = [
   "microplastics",
   "vlaggen-kiezen",
   "rpet-ciclo-polyester",
+  "vlag-laten-maken-met-logo",
 ];
 
 /** Elk publiek pad van de nieuwe site, zonder trailing slash. */

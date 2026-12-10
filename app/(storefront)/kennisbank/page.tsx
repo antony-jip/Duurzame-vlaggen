@@ -64,6 +64,13 @@ const ARTICLES = [
     body: "Welk formaat past bij welke masthoogte? Een praktische gids voor mastvlaggen en baniervlaggen, met alle standaardmaten.",
     href: "/kennisbank/vlaggen-kiezen",
   },
+  {
+    icon: <FlagMast size={24} />,
+    kicker: "Stap voor stap",
+    title: "Vlag laten maken met logo",
+    body: "Van logo naar vlag in vier stappen: type en formaat kiezen, bestand uploaden, bestellen of een offerte vragen.",
+    href: "/kennisbank/vlag-laten-maken-met-logo",
+  },
 ];
 
 // Verdieping elders op de site.
