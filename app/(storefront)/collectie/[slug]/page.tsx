@@ -340,7 +340,7 @@ export default async function ProductPage({
 
           {product.slug === "beachvlag" && (
             <p className={styles.landenTip}>
-              <strong>Staat je beachflag al?</strong> Is alleen het doek
+              <strong>Heb je al een beachflag?</strong> Is alleen het doek
               versleten, <Link href="/beachflag-doek-vervangen">vervang dan
               alleen het doek</Link> en houd stok en voet.
             </p>
