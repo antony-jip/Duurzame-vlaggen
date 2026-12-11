@@ -134,6 +134,9 @@ export default function VoorGemeentenPage() {
               <Link href="/certificeringen" className={styles.heroLink}>
                 Bekijk de certificeringen
               </Link>
+              <Link href="/aanbesteding" className={styles.heroLink}>
+                Bestektekst voor je aanbesteding
+              </Link>
               <Link href={ONDERBOUWING_PAD} className={styles.heroLink}>
                 {ONDERBOUWING_LINK_TEKST}
               </Link>
