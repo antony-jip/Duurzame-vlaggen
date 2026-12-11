@@ -41,7 +41,7 @@ const REFERENTIE_PCT =
   HOOFDTEST.referentiePct === null ? null : pctNl(HOOFDTEST.referentiePct);
 
 const PAD = "/kennisbank/rpet-ciclo-polyester";
-const TITEL = "rPET, Flag-CiCLO of gewoon polyester: welk vlaggendoek kies je?";
+const TITEL = "rPET, Flag-CiCLO of polyester: welk doek?";
 const OMSCHRIJVING =
   "Een eerlijke vergelijking van drie soorten vlaggendoek voor duurzame vlaggen: gerecycled polyester, biologisch afbreekbaar Flag-CiCLO en nieuw polyester. Per rij grondstof, vezelafgifte, einde levensduur, testrapport, aanbestedingen en prijs.";
 

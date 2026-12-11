@@ -38,9 +38,9 @@ import { breadcrumbJsonLd, jsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/afbreekbaarheid" },
-  title: "Biologisch afbreekbaar vlaggendoek. De testresultaten",
+  title: "Biologisch afbreekbaar vlaggendoek: tests",
   description:
-    "Wat betekent biologisch afbreekbaar precies? Vier onafhankelijke ASTM-tests in zeewater, bodem, stortplaats en rioolslib, met percentages, termijnen en de grenzen van de test. Geen claim zonder cijfer.",
+    "Wat betekent biologisch afbreekbaar precies? Vier ASTM-tests in zeewater, bodem, stortplaats en rioolslib, met percentages, termijnen en de grenzen van de test.",
 };
 
 const WAVE_PATH =

@@ -45,7 +45,7 @@ const REFERENTIE_PCT =
   HOOFDTEST.referentiePct === null ? null : pctNl(HOOFDTEST.referentiePct);
 
 const PAD = "/materiaaldossier";
-const TITEL = "Materiaaldossier vlaggendoek. Wat polyester doet in het milieu";
+const TITEL = "Materiaaldossier vlaggendoek";
 const OMSCHRIJVING =
   "Feitelijk dossier over vlaggendoek van polyester: wat er na weggooien werkelijk gebeurt, waarom elke geweven vlag vezels afgeeft, en wat biologisch afbreekbaar polyester daar wel en niet aan verandert. Met de grenzen van het onderzoek erbij.";
 

@@ -40,7 +40,7 @@ import { breadcrumbJsonLd, jsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/aanbesteding" },
-  title: "Bestektekst duurzame vlaggen. Aanbesteding en inkoopcriteria",
+  title: "Bestektekst duurzame vlaggen",
   description: `Kant-en-klare bestektekst voor duurzame vlaggen: eis, bewijsmiddel en gunningscriterium voor biologisch afbreekbaar vlaggendoek. Met de gemeten uitkomst van ${pctNl(HOOFDTEST.afbraakPct)}% afbraak in zeewater in ${HOOFDTEST.duur} volgens ${HOOFDTEST.norm}.`,
 };
 
