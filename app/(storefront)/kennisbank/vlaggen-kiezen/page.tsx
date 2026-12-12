@@ -192,7 +192,7 @@ export default function VlaggenKiezenPage() {
               <span className={styles.heroStatLabel}>Vlagtypes</span>
             </div>
             <div className={styles.heroStat}>
-              <span className={styles.heroStatValue}>3 tot 12 m</span>
+              <span className={styles.heroStatValue}>2 tot 11 m</span>
               <span className={styles.heroStatLabel}>Masthoogtes</span>
             </div>
             <div className={styles.heroStat}>
@@ -267,12 +267,12 @@ export default function VlaggenKiezenPage() {
               masthoogtes. Vuistregel: hoe hoger de mast, hoe groter de vlag.
             </p>
           </div>
-          <div className={styles.cardGrid2}>
+          <div className={`${styles.cardGrid} ${styles.cardGrid2}`}>
             <div className={styles.card}>
               <span className={styles.cardIcon} aria-hidden="true">
                 <FlagMast size={24} />
               </span>
-              <span className={styles.cardKicker}>6 tot 12 m masten</span>
+              <span className={styles.cardKicker}>2 tot 10 m masten</span>
               <h3>Mastvlag-formaten</h3>
               <ul className={styles.cardList}>
                 {MAST_SIZES.map((row) => (
@@ -289,7 +289,7 @@ export default function VlaggenKiezenPage() {
               <span className={styles.cardIcon} aria-hidden="true">
                 <FlagBanier size={24} />
               </span>
-              <span className={styles.cardKicker}>3 tot 8 m masten</span>
+              <span className={styles.cardKicker}>5 tot 11 m masten</span>
               <h3>Baniervlag-formaten</h3>
               <ul className={styles.cardList}>
                 {BANIER_SIZES.map((row) => (
@@ -313,7 +313,8 @@ export default function VlaggenKiezenPage() {
                 We leveren ook vlaggenmasten, met 5 tot 15 jaar breukgarantie
                 afhankelijk van het type.{" "}
                 <Link href="/collectie/vlaggenmast">Bekijk vlaggenmasten</Link>{" "}
-                of vraag advies over de juiste combinatie.
+                of vraag advies over de juiste combinatie.{" "}
+                <Link href="/kennisbank/welke-maat-vlag-bij-welke-mast">Zie de maattabel per masthoogte</Link>.
               </p>
             </div>
           </div>
