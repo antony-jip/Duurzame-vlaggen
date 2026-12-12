@@ -32,7 +32,7 @@ const STAPPEN = [
     meta: "Stap 1",
     title: "Kies het type en het formaat",
     body: "Een mastvlag hoort bij een vlaggenmast, een baniervlag bij een baniermast, een gevelvlag hangt aan een uithouder en een beachvlag heeft geen mast nodig. Bij een mast-, banier- of gevelvlag volgt het formaat uit de masthoogte. Maten staan altijd als breedte × hoogte.",
-    href: "/kennisbank/vlaggen-kiezen",
+    href: "/kennisbank/welke-maat-vlag-bij-welke-mast",
     link: "Welk formaat bij welke mast",
   },
   {

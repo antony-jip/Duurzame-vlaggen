@@ -104,6 +104,7 @@ function mastvlagGids(product: CatalogProduct): Koopgids {
       {
         vraag: "Welke maat mastvlag past bij mijn vlaggenmast?",
         antwoord: `De masthoogte bepaalt de maat. Maten geven we altijd als breedte × hoogte: ${maten.join("; ")}.${populair ? ` De meest gekozen maat is ${populair.label}.` : ""}`,
+        link: { href: "/kennisbank/welke-maat-vlag-bij-welke-mast", tekst: "Maattabel per masthoogte" },
       },
       {
         vraag: "Heb ik ook een vlaggenmast nodig?",

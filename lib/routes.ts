@@ -51,6 +51,7 @@ export const KENNISBANK_SLUGS = [
   "csrd-compliance",
   "microplastics",
   "vlaggen-kiezen",
+  "welke-maat-vlag-bij-welke-mast",
   "rpet-ciclo-polyester",
   "vlag-laten-maken-met-logo",
 ];

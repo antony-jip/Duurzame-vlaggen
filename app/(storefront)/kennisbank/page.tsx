@@ -71,6 +71,13 @@ const ARTICLES = [
     body: "Van logo naar vlag in vier stappen: type en formaat kiezen, bestand uploaden, bestellen of een offerte vragen.",
     href: "/kennisbank/vlag-laten-maken-met-logo",
   },
+  {
+    icon: <FlagMast size={24} />,
+    kicker: "Maatgids",
+    title: "Welke maat vlag bij welke mast",
+    body: "Per masthoogte de maat voor een mastvlag en een baniervlag, als breedte × hoogte, met links om direct samen te stellen.",
+    href: "/kennisbank/welke-maat-vlag-bij-welke-mast",
+  },
 ];
 
 // Verdieping elders op de site.
