@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   // vraag). 31 tekens, met "duurzame" er nog steeds in.
   title: "Duurzame vlaggen voor gemeenten",
   description:
-    "Vlaggen voor gemeenten, op doek waarvan losgelaten vezels afbreken. In zeewater brak 94,2% van het doek af in ruim drie en een half jaar (ASTM D6691). Klaar voor MVI en aanbestedingen.",
+    `Vlaggen voor gemeenten op biologisch afbreekbaar doek. ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}. Klaar voor MVI en aanbestedingen.`,
 };
 
 const WAVE_PATH =

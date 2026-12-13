@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   // is die "afbreekbaar polyester" en "pet vlaggen" hoort te bedienen. Beide
   // termen zitten nu in de titel; "biologisch afbreekbaar" blijft staan.
   title: "Biologisch afbreekbaar polyester (PET)",
-  description: `Flag-CiCLO® is biologisch afbreekbaar polyester: PET met een additief dat de vezel voedsel maakt voor micro-organismen. In zeewater brak ${pctNl(HOOFDTEST.afbraakPct)}% van het doek af in ${HOOFDTEST.duur} (${HOOFDTEST.norm}).`,
+  description: `Flag-CiCLO® is biologisch afbreekbaar polyester: PET met een additief voor micro-organismen. ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}.`,
 };
 
 const WAVE_PATH =

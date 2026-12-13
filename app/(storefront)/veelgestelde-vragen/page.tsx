@@ -22,7 +22,7 @@ import {
 export const metadata: Metadata = {
   title: "Veelgestelde vragen",
   description:
-    "Eerlijke antwoorden over duurzame, biologisch afbreekbare vlaggen: Flag-CiCLO®-technologie, gemeten afbraak, bestellen, levertijden en formaten. We reageren binnen 24 uur.",
+    "Eerlijke antwoorden over duurzame, biologisch afbreekbare vlaggen: Flag-CiCLO®, gemeten afbraak, bestellen, levertijden en formaten. Reactie binnen 24 uur.",
   alternates: { canonical: "/veelgestelde-vragen" },
 };
 

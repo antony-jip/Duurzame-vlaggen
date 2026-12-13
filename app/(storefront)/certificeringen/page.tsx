@@ -22,7 +22,7 @@ import {
 export const metadata: Metadata = {
   alternates: { canonical: "/certificeringen" },
   title: "Certificeringen duurzame vlaggen",
-  description: `Geen marketingclaims maar labresultaten voor biologisch afbreekbaar vlaggendoek: ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur} (${HOOFDTEST.norm}), plus OEKO-TEX ECO PASSPORT en EU REACH.`,
+  description: `Labresultaten voor biologisch afbreekbaar vlaggendoek: ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}, plus OEKO-TEX ECO PASSPORT en EU REACH.`,
 };
 
 const WAVE_PATH =

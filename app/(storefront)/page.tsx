@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     absolute: "Duurzame Vlaggen. Biologisch afbreekbaar.",
   },
   description:
-    "Biologisch afbreekbare banier-, mast-, gevel- en beachvlaggen. Van ons doek brak 94,2% af in zeewater in ruim drie en een half jaar (ASTM D6691). Binnen 5 werkdagen geleverd.",
+    `Biologisch afbreekbare banier-, mast-, gevel- en beachvlaggen. ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}. Binnen 5 werkdagen geleverd.`,
 };
 
 /* De vier geruststellingen, als strip onder de vlaggen in plaats van als eigen

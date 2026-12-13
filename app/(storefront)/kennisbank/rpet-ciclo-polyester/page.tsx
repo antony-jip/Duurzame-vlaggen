@@ -43,7 +43,7 @@ const REFERENTIE_PCT =
 const PAD = "/kennisbank/rpet-ciclo-polyester";
 const TITEL = "rPET, Flag-CiCLO of polyester: welk doek?";
 const OMSCHRIJVING =
-  "Een eerlijke vergelijking van drie soorten vlaggendoek voor duurzame vlaggen: gerecycled polyester, biologisch afbreekbaar Flag-CiCLO en nieuw polyester. Per rij grondstof, vezelafgifte, einde levensduur, testrapport, aanbestedingen en prijs.";
+  "Vergelijking van drie soorten vlaggendoek voor duurzame vlaggen: gerecycled polyester, afbreekbaar Flag-CiCLO en nieuw polyester. Per rij feiten en prijs.";
 
 export const metadata: Metadata = {
   alternates: { canonical: PAD },

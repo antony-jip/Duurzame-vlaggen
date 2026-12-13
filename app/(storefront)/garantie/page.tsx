@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/garantie" },
   title: "Garantie. Kwaliteit zwart op wit",
   description:
-    "Transparante garantie op duurzame vlaggen, vlaggenmasten en accessoires. Tot 15 jaar breukgarantie op masten, productiefouten altijd vergoed en reactie binnen 24 uur.",
+    "Transparante garantie op duurzame vlaggen, masten en accessoires: tot 15 jaar breukgarantie op masten, productiefouten vergoed, reactie binnen 24 uur.",
 };
 
 const WAVE_PATH =

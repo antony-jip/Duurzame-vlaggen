@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   // vereniging". Beide woorden staan er nu in; 40 tekens, dus binnen budget.
   title: "Clubvlaggen voor verenigingen. Duurzaam.",
   description:
-    "Duurzame vlaggen voor je vereniging: biologisch afbreekbare clubvlaggen in jullie exacte clubkleuren, met staffelkorting vanaf 10 stuks en doek waarvan losgelaten vezels afbreken.",
+    "Duurzame vlaggen voor je vereniging: biologisch afbreekbare clubvlaggen in jullie exacte clubkleuren, met staffelkorting vanaf 10 stuks.",
 };
 
 const WAVE_PATH =

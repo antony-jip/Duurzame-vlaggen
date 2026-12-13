@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/kennisbank" },
   title: "Kennisbank over duurzame vlaggen",
   description:
-    "Van Flag-CiCLO®-technologie en de CSRD tot microplastics en de juiste vlag kiezen: verdiep je in duurzame, biologisch afbreekbare vlaggen met onze kennisbankartikelen.",
+    "Van Flag-CiCLO® en de CSRD tot microplastics en de juiste vlag kiezen: verdiep je in duurzame, biologisch afbreekbare vlaggen.",
 };
 
 const WAVE_PATH =

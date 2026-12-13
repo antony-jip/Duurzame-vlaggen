@@ -41,7 +41,7 @@ import { breadcrumbJsonLd, jsonLd } from "@/lib/seo";
 export const metadata: Metadata = {
   alternates: { canonical: "/aanbesteding" },
   title: "Bestektekst duurzame vlaggen",
-  description: `Kant-en-klare bestektekst voor duurzame vlaggen: eis, bewijsmiddel en gunningscriterium voor biologisch afbreekbaar vlaggendoek. Met de gemeten uitkomst van ${pctNl(HOOFDTEST.afbraakPct)}% afbraak in zeewater in ${HOOFDTEST.duur} volgens ${HOOFDTEST.norm}.`,
+  description: `Bestektekst voor duurzame vlaggen: eis, bewijsmiddel en gunningscriterium. Met meting: ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}.`,
 };
 
 const WAVE_PATH =

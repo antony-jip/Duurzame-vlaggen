@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   // Hier stond "circa 3 werkdagen": dat was de productietijd ná goedkeuring van
   // de drukproef, maar zo leest niemand een snippet.
   description:
-    "Biologisch afbreekbare bedrijfsvlaggen met dezelfde kwaliteit als polyester. In zeewater brak 94,2% van het doek af in ruim drie en een half jaar (ASTM D6691). Inkoopdossier inbegrepen, geleverd in 5 werkdagen.",
+    `Biologisch afbreekbare bedrijfsvlaggen met polyesterkwaliteit. ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}. Inkoopdossier inbegrepen.`,
 };
 
 const WAVE_PATH =

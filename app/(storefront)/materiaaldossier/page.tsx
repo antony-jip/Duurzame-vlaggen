@@ -47,7 +47,7 @@ const REFERENTIE_PCT =
 const PAD = "/materiaaldossier";
 const TITEL = "Materiaaldossier vlaggendoek";
 const OMSCHRIJVING =
-  "Feitelijk dossier over vlaggendoek van polyester: wat er na weggooien werkelijk gebeurt, waarom elke geweven vlag vezels afgeeft, en wat biologisch afbreekbaar polyester daar wel en niet aan verandert. Met de grenzen van het onderzoek erbij.";
+  "Feitelijk dossier over vlaggendoek van polyester: wat er na weggooien gebeurt, waarom elke geweven vlag vezels afgeeft en wat afbreekbaar polyester verandert.";
 
 export const metadata: Metadata = {
   alternates: { canonical: PAD },

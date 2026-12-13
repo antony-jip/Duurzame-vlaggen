@@ -41,14 +41,24 @@ export async function generateMetadata({
   const canonical = `/landenvlaggen/${land.slug}`;
   // Kort genoeg voor de SERP (ook bij lange landnamen); de formatenreeks
   // maakte hem 200+ tekens en Google kapte hem af.
-  const description = `Bestel de vlag van ${land.naam} als mastvlag van biologisch afbreekbaar doek, in vijf formaten. Wij maken het drukbestand. Binnen 5 werkdagen op je mast.`;
+  const lang = `Bestel de vlag van ${land.naam} als mastvlag van biologisch afbreekbaar doek, in vijf formaten. Wij maken het drukbestand. Binnen 5 werkdagen op je mast.`;
+  const kort = `Bestel de vlag van ${land.naam} als mastvlag van biologisch afbreekbaar doek, in vijf formaten. Binnen 5 werkdagen geleverd.`;
+  const description = lang.length <= 160 ? lang : kort.length <= 160 ? kort : `Vlag van ${land.naam} op biologisch afbreekbaar doek, in vijf formaten. Binnen 5 werkdagen geleverd.`;
+  // Titelgrens 41 tekens; bij lange landnamen vervalt "Vlag van" en "kopen".
+  const volledigeTitel = `Vlag van ${land.naam} kopen`;
+  const titel =
+    volledigeTitel.length <= 41
+      ? volledigeTitel
+      : `Vlag ${land.naam}`.length <= 41
+        ? `Vlag ${land.naam}`
+        : land.naam;
 
   return {
-    // Vast patroon dat voor álle 249 landen klopt: geen bijvoeglijke vormen
+    // Vast patroon (bij lange landnamen ingekort tot de titelgrens): geen bijvoeglijke vormen
     // ("Duitse vlag") die je niet betrouwbaar kunt genereren. Kaal gehouden,
     // want de landnaam varieert van "Chili" tot "Verenigde Arabische Emiraten"
     // — met een payoff erachter kapte Google de merknaam eraf.
-    title: `Vlag van ${land.naam} kopen`,
+    title: titel,
     description,
     alternates: { canonical },
     openGraph: {

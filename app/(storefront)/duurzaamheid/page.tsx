@@ -14,7 +14,7 @@ import {
 export const metadata: Metadata = {
   alternates: { canonical: "/duurzaamheid" },
   title: "Duurzaamheid. Flag-CiCLO® technologie",
-  description: `Duurzame vlaggen van biologisch afbreekbaar Flag-CiCLO® doek. In zeewater brak ${pctNl(HOOFDTEST.afbraakPct)}% van het doek af in ${HOOFDTEST.duur}, gemeten volgens ${HOOFDTEST.norm}. Bij elke bestelling zit het inkoopdossier met de testresultaten.`,
+  description: `Duurzame vlaggen van biologisch afbreekbaar Flag-CiCLO® doek. ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}. Inkoopdossier bij elke bestelling.`,
 };
 
 /* The four-phase breakdown of how a Flag-CiCLO® flag returns to nature.

@@ -44,7 +44,7 @@ const SQUARE = MATEN.filter((m) => m.label.startsWith("Square"));
 export const metadata: Metadata = {
   alternates: { canonical: "/beachflag-doek-vervangen" },
   title: "Beachflag doek vervangen, afbreekbaar",
-  description: `Alleen het doek van je beachflag vervangen, zonder nieuwe stok en voet. Kies de maat van je straight- of squareflag en bestel een los doek van biologisch afbreekbaar materiaal: ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur} volgens ${HOOFDTEST.norm}.`,
+  description: `Alleen het doek van je beachflag vervangen, zonder stok en voet. Kies je maat. ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}.`,
 };
 
 const WAVE_PATH =

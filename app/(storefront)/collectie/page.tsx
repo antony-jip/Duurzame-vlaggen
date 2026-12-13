@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   // in. 34 tekens, dus binnen het budget dat de suffix overlaat.
   title: "Duurzame vlaggen bedrukken op maat",
   description:
-    "Duurzame vlaggen bedrukken of laten maken op biologisch afbreekbaar doek: baniervlag, mastvlag, beachvlag, gevelvlag en aluminium vlaggenmast. Met materiaalpaspoort, geleverd in 5 werkdagen.",
+    "Duurzame vlaggen laten bedrukken op biologisch afbreekbaar doek: baniervlag, mastvlag, beachvlag, gevelvlag en vlaggenmast. Geleverd in 5 werkdagen.",
 };
 
 const TRUST = [
