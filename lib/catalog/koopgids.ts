@@ -55,6 +55,10 @@ function prijsVraag(
   return {
     vraag: `Wat kost een ${product.name.toLowerCase()}?`,
     antwoord: `${naamMv} beginnen bij ${euro(product.priceFrom)} excl. btw ${basis}. Kies je maat en opties in de configurator en je ziet direct de prijs voor jouw combinatie. ${staffelZin()}`,
+    link: {
+      href: "/kennisbank/wat-kost-een-vlag-laten-bedrukken",
+      tekst: "Prijzen per type en maat",
+    },
   };
 }
 

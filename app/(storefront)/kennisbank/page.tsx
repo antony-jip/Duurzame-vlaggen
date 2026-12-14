@@ -78,6 +78,13 @@ const ARTICLES = [
     body: "Per masthoogte de maat voor een mastvlag en een baniervlag, als breedte × hoogte, met links om direct samen te stellen.",
     href: "/kennisbank/welke-maat-vlag-bij-welke-mast",
   },
+  {
+    icon: <FlagMast size={24} />,
+    kicker: "Prijzen",
+    title: "Wat kost een vlag laten bedrukken",
+    body: "De prijs per type en maat, staffelkorting, ontwerp en verzending, rechtstreeks uit onze prijslijst.",
+    href: "/kennisbank/wat-kost-een-vlag-laten-bedrukken",
+  },
 ];
 
 // Verdieping elders op de site.

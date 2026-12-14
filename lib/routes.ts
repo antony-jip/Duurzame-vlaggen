@@ -54,6 +54,7 @@ export const KENNISBANK_SLUGS = [
   "welke-maat-vlag-bij-welke-mast",
   "rpet-ciclo-polyester",
   "vlag-laten-maken-met-logo",
+  "wat-kost-een-vlag-laten-bedrukken",
 ];
 
 /** Elk publiek pad van de nieuwe site, zonder trailing slash. */
