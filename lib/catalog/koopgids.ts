@@ -72,6 +72,7 @@ const ONTWERP: GidsVraag = {
   vraag: "Hoe lever ik mijn ontwerp aan?",
   antwoord:
     "Upload een PDF-, JPG- of PNG-bestand tot 50 MB en je ziet meteen een drukproef. Heb je nog geen bestand, dan kun je later aanleveren of ons laten ontwerpen. Laat je ons ontwerpen, dan betaal je daar eenmalig per order voor (het bedrag zie je in de configurator) en krijg je eerst een drukproef voordat we drukken.",
+  link: { href: "/kennisbank/vlag-laten-maken-met-logo", tekst: "Vlag laten maken met logo in vier stappen" },
 };
 
 const LEVENSDUUR: GidsVraag = {
@@ -200,6 +201,7 @@ function baniervlagGids(product: CatalogProduct): Koopgids {
       {
         vraag: "Welke maat baniervlag past bij mijn baniermast?",
         antwoord: `Kies de maat die past bij je mast. Maten geven we altijd als breedte × hoogte. ${perBreedte.join(". ")}.${populair ? ` De meest gekozen maat is ${populair.label}.` : ""}`,
+        link: { href: "/kennisbank/welke-maat-vlag-bij-welke-mast", tekst: "Maattabel per masthoogte" },
       },
       {
         vraag: "Wat is het verschil tussen een baniervlag en een mastvlag?",

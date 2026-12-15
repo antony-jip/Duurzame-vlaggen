@@ -287,6 +287,18 @@ export default async function Home() {
             <Link href="/kennisbank/microplastics">
               microplastics uit vlaggen
             </Link>
+            . Twijfel je over de maat of de prijs, lees dan{" "}
+            <Link href="/kennisbank/welke-maat-vlag-bij-welke-mast">
+              welke maat vlag bij welke mast
+            </Link>{" "}
+            past, of{" "}
+            <Link href="/kennisbank/wat-kost-een-vlag-laten-bedrukken">
+              wat een vlag laten bedrukken kost
+            </Link>
+            . Een eigen logo op je vlag? Zo{" "}
+            <Link href="/kennisbank/vlag-laten-maken-met-logo">
+              laat je een vlag maken met logo
+            </Link>
             .
           </p>
         </Container>
