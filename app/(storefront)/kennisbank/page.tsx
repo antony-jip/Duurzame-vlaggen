@@ -85,6 +85,13 @@ const ARTICLES = [
     body: "De prijs per type en maat, staffelkorting, ontwerp en verzending, rechtstreeks uit onze prijslijst.",
     href: "/kennisbank/wat-kost-een-vlag-laten-bedrukken",
   },
+  {
+    icon: <FlagMast size={24} />,
+    kicker: "Doelgroepen",
+    title: "Vlaggen voor evenementen en sportclubs",
+    body: "Welke vlag bij welke plek, hoeveel je bestelt en wat je vooraf regelt, met staffelkorting en offerte.",
+    href: "/kennisbank/vlaggen-voor-evenementen-en-sportclubs",
+  },
 ];
 
 // Verdieping elders op de site.

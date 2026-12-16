@@ -177,8 +177,8 @@ function beachvlagGids(product: CatalogProduct): Koopgids {
       {
         vraag: "Ik wil beachvlaggen voor mijn club, evenement of bedrijf.",
         antwoord:
-          "Dat kan. Op de pagina voor verenigingen lees je over staffelkorting en clubkleuren. Twijfel je over aantallen en maten, vraag dan een offerte aan via de configurator.",
-        link: { href: "/voor-verenigingen", tekst: "Beachvlaggen voor verenigingen" },
+          "Dat kan. In de gids voor evenementen en sportclubs lees je welke vlag waar past en hoe de staffelkorting werkt. Twijfel je over aantallen en maten, vraag dan een offerte aan via de configurator.",
+        link: { href: "/kennisbank/vlaggen-voor-evenementen-en-sportclubs", tekst: "Vlaggen voor evenementen en sportclubs" },
       },
     ],
   };
