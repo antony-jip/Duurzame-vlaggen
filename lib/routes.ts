@@ -55,6 +55,7 @@ export const KENNISBANK_SLUGS = [
   "rpet-ciclo-polyester",
   "vlag-laten-maken-met-logo",
   "wat-kost-een-vlag-laten-bedrukken",
+  "vlaggen-voor-evenementen-en-sportclubs",
 ];
 
 /** Elk publiek pad van de nieuwe site, zonder trailing slash. */

@@ -309,6 +309,9 @@ export default function VoorVerenigingenPage() {
                 <Link href="/collectie" className={styles.ctaLink}>
                   Bekijk de collectie
                 </Link>
+                <Link href="/kennisbank/vlaggen-voor-evenementen-en-sportclubs" className={styles.ctaLink}>
+                  Welke vlag waar? Lees de gids
+                </Link>
               </div>
             </div>
           </div>
