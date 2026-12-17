@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { STAFFEL_TIERS } from "@/lib/pricing/local-catalog";
 import Link from "next/link";
 import styles from "../info.module.css";
 import {
@@ -34,13 +35,14 @@ const REFERENTIE_PCT =
 const BODEMTEST =
   AFBRAAK_TESTS.find((test) => test.omgeving === "Bodem") ?? HOOFDTEST;
 
+const EERSTE_STAFFEL = STAFFEL_TIERS.find((t) => t.discount > 0)!.qty;
+
 export const metadata: Metadata = {
   alternates: { canonical: "/voor-verenigingen" },
   // De pagina heette overal "clubvlaggen", maar er wordt gezocht op "vlaggen
   // vereniging". Beide woorden staan er nu in; 40 tekens, dus binnen budget.
   title: "Clubvlaggen voor verenigingen. Duurzaam.",
-  description:
-    "Duurzame vlaggen voor je vereniging: biologisch afbreekbare clubvlaggen in jullie exacte clubkleuren, met staffelkorting vanaf 10 stuks.",
+  description: `Duurzame vlaggen voor je vereniging: biologisch afbreekbare clubvlaggen in jullie exacte clubkleuren, met staffelkorting vanaf ${EERSTE_STAFFEL} stuks.`,
 };
 
 const WAVE_PATH =
@@ -50,7 +52,7 @@ const REASONS = [
   {
     icon: <Check size={24} />,
     title: "Clubkorting",
-    body: "Hoe meer vlaggen, hoe voordeliger: staffelkorting vanaf 10 stuks. Elke euro telt bij een vereniging. Dat snappen wij.",
+    body: `Hoe meer vlaggen, hoe voordeliger: staffelkorting vanaf ${EERSTE_STAFFEL} stuks. Elke euro telt bij een vereniging. Dat snappen wij.`,
   },
   {
     icon: <Recycle size={24} />,
@@ -140,7 +142,8 @@ export default function VoorVerenigingenPage() {
             </h1>
             <p className={styles.heroSub}>
               Duurzame, biologisch afbreekbare vlaggen voor jullie vereniging.
-              Zelfde kwaliteit en clubkleuren als traditioneel polyester. Vezels die tijdens gebruik loslaten breken af in plaats van te blijven
+              Zelfde kwaliteit en clubkleuren als traditioneel polyester. Vezels
+              die tijdens gebruik loslaten breken af in plaats van te blijven
               liggen. In {HOOFDTEST.omgeving.toLowerCase()} brak {HOOFD_PCT}%
               van het doek af in {HOOFDTEST.duur} ({HOOFDTEST.norm}).
             </p>
@@ -229,7 +232,8 @@ export default function VoorVerenigingenPage() {
                 term waarop verenigingen zoeken. */}
             <h2 id="products-title">Vlaggen voor elke vereniging.</h2>
             <p className="lead">
-              Van clubhuis tot wedstrijdveld: vlaggen die opvallen en waarvan losgelaten vezels afbreken.
+              Van clubhuis tot wedstrijdveld: vlaggen die opvallen en waarvan
+              losgelaten vezels afbreken.
             </p>
           </div>
           <div className={styles.cardGrid}>

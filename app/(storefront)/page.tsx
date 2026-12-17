@@ -33,8 +33,7 @@ export const metadata: Metadata = {
   title: {
     absolute: "Duurzame Vlaggen. Biologisch afbreekbaar.",
   },
-  description:
-    `Biologisch afbreekbare banier-, mast-, gevel- en beachvlaggen. ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}. Binnen 5 werkdagen geleverd.`,
+  description: `Biologisch afbreekbare banier-, mast-, gevel- en beachvlaggen. ${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater in ${HOOFDTEST.duur}. Binnen 5 werkdagen geleverd.`,
 };
 
 /* De vier geruststellingen, als strip onder de vlaggen in plaats van als eigen
@@ -44,7 +43,10 @@ export const metadata: Metadata = {
    vlag kiest. De uitleg staat op /duurzaamheid. */
 const USPS = [
   { icon: <Leaf size={20} />, title: "Biologisch afbreekbaar doek" },
-  { icon: <Recycle size={20} />, title: "94,2% afgebroken in zeewater" },
+  {
+    icon: <Recycle size={20} />,
+    title: `${pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater`,
+  },
   { icon: <Droplet size={20} />, title: "Inkt op waterbasis" },
   { icon: <Check size={20} />, title: "Losgelaten vezels breken af" },
   { icon: <ShieldCheck size={20} />, title: "Inkoopdossier bij elke order" },
@@ -126,7 +128,7 @@ export default async function Home() {
               100% vlag.
               <br />
               <span className={styles.heroAccent}>
-                {pctNl(HOOFDTEST.afbraakPct)}% verdwenen.
+                {pctNl(HOOFDTEST.afbraakPct)}% afgebroken in zeewater.
               </span>
             </h1>
             <p className={styles.heroSub}>
@@ -497,7 +499,10 @@ export default async function Home() {
                 </span>
                 Ons doek
               </span>
-              <p>Breekt af, voor 94,2% in zeewater.</p>
+              <p>
+                Breekt af, voor {pctNl(HOOFDTEST.afbraakPct)}% in zeewater, in{" "}
+                {HOOFDTEST.duur}.
+              </p>
             </div>
           </div>
           {/* De wettelijk vereiste onderbouwing bij de claim hierboven: elke
