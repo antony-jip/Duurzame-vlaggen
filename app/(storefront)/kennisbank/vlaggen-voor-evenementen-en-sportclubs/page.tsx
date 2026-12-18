@@ -15,7 +15,7 @@ const HOOFD_PCT = pctNl(HOOFDTEST.afbraakPct);
 const HOOFD_OMGEVING = HOOFDTEST.omgeving.toLowerCase();
 
 const PAD = "/kennisbank/vlaggen-voor-evenementen-en-sportclubs";
-const TITEL = "Vlaggen voor evenementen en sportclubs";
+const TITEL = "Duurzame vlaggen voor evenementen";
 const OMSCHRIJVING =
   "Welke vlag past bij een evenement of sportclub? Beachvlag, baniervlag, gevelvlag en mastvlag op biologisch afbreekbaar doek, met staffelkorting.";
 
