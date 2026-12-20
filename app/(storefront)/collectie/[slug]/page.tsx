@@ -53,9 +53,9 @@ const accentClass: Record<CatalogProduct["accent"], string> = {
  */
 const SEO_TITLES: Record<string, string> = {
   baniervlag: "Baniervlag bedrukken op afbreekbaar doek",
-  mastvlag: "Mastvlag bedrukken. Breekt af, valt op.",
+  mastvlag: "Mastvlag bedrukken op afbreekbaar doek",
   beachvlag: "Beachvlag met je logo, afbreekbaar doek",
-  gevelvlag: "Gevelvlag bedrukken. Aan de straat.",
+  gevelvlag: "Gevelvlag bedrukken op afbreekbaar doek",
   vlaggenmast: "Vlaggenmast kopen. Aluminium Easylift.",
 };
 
